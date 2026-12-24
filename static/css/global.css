@@ -1,12 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 :root {
     --color-primary: #014BAA;
     --color-primary-hover: #003B87;
+    --color-secondary: #8CADD8;
 
     --color-background: #F8F3F0;
-    --color-background-secondary: #CFD7E4;
-    --color-background-warm: #F2E5D8;
+    --color-background-player: #CFD7E4;
+    --color-background-page: #F2E5D8;
+    --color-background-surface: #F5ECE4;
+    
+    --color-border: #E8DDD8;
 
     --color-text: #1D2424;
     --color-text-secondary: #5A5A5A;
@@ -14,8 +19,6 @@
     --color-danger: #D93025;
     --color-danger-hover: #B3261E;
     
-    --color-border: #E8DDD8;
-
     --radius-sm: 12px;
     --radius-md: 20px;
     --radius-lg: 28px;
@@ -24,7 +27,7 @@
 }
 
 body {
-    background-color: var(--color-background-warm);
+    background-color: var(--color-background-page);
     font-family: "Inter", sans-serif;
     height: calc(100vh - var(--margin) * 2);
     margin: var(--margin);
@@ -32,6 +35,13 @@ body {
 
 .blue {
     color: var(--color-primary);
+}
+.geist {
+    font-family: "Geist Mono", monospace;
+}
+
+.grey {
+    color: var(--color-text-secondary) !important;
 }
 
 button, .btn {

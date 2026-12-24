@@ -61,7 +61,7 @@ nav a.active i {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: var(--color-background-secondary);
+    background-color: var(--color-background-player);
     border-radius: var(--radius-lg);
     padding: 10px;
     margin-bottom: 8px;
@@ -97,7 +97,7 @@ nav a.active i {
 }
 
 .player-btn {
-    background-color: var(--color-background-secondary);
+    background-color: var(--color-background-player);
     color: var(--color-primary);
 }
 

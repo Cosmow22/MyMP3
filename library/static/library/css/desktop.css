@@ -40,7 +40,7 @@ td, th {
 
 /* Survol uniquement sur les lignes du tbody */
 tbody tr:hover > td {
-    background: var(--color-background-warm);
+    background: var(--color-background-page);
 }
 
 tbody tr:hover > td:first-child {

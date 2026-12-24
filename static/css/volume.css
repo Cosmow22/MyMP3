@@ -1,5 +1,5 @@
 :root {
-  --surface: var(--color-background-secondary);
+  --surface: var(--color-background-player);
   --ink: var(--color-primary);
   --muted: var(--color-text );
   --track: var(--color-text);
@@ -21,7 +21,7 @@
 }
 .volume__btn:hover { 
   color: var(--accent); 
-  background-color: var(--color-background-secondary);
+  background-color: var(--color-background-player);
 }
 .volume__btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .volume__btn svg { width: 26px; height: 26px; }

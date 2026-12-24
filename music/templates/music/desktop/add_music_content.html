@@ -8,4 +8,31 @@
     <i class="ph-bold ph-arrow-left"></i>
 </a>
 
-<h1>You can add a music here !  </h1>
+<h1>Add a song</h1>
+<p>Import an audio file and fill in its details: it will automatically be added to your library.</p>
+<div id="parent">
+<div class="upload-container">
+    <p class="geist grey">AUDIO FILE</p>
+    <div class="drop-zone">
+        <i class="ph-bold ph-upload-simple"></i>
+        <p>Drag & Drop your music file here</p>
+        <span>or</span>
+        <label for="file-input">Browse files</label>
+        <input type="file" id="file-input" hidden>
+    </div>
+</div>
+<div class="upload-container" id="album-cover-container">
+    <div>
+        <p class="geist grey">ALBUM COVER</p>
+        <img src="{% static 'images/default_album_cover_single.png' %}" id="album-cover" alt="Default Album Cover">
+    </div>
+    <div class="drop-zone">
+        <i class="ph-bold ph-upload-simple"></i>
+        <p>Drag & Drop your album cover here</p>
+        <span>or</span>
+        <label for="file-input">Browse files</label>
+        <input type="file" id="file-input" hidden>
+    </div>
+</div>
+<div id="metadata-container">TEST</div>
+</div>
