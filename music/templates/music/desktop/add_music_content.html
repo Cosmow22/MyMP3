@@ -2,6 +2,11 @@
 
 <head hx-head="merge">
     <link rel="stylesheet" href="{% static 'music/desktop/css/add_music.css' %}">
+    
+    <script src="https://unpkg.com/dropzone@5/dist/min/dropzone.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/dropzone@5/dist/min/dropzone.min.css" type="text/css" />
+    
+    <script src="{% static 'music/desktop/js/dropzone.js' %}" defer></script>
 </head>
 
 <a id="back-btn" href="/library/">
@@ -11,16 +16,23 @@
 <h1>Add a song</h1>
 <p>Import an audio file and fill in its details: it will automatically be added to your library.</p>
 <div id="parent">
-<div class="upload-container">
-    <p class="geist grey">AUDIO FILE</p>
-    <div class="drop-zone">
-        <i class="ph-bold ph-upload-simple"></i>
-        <p>Drag & Drop your music file here</p>
-        <span>or</span>
-        <label for="file-input">Browse files</label>
-        <input type="file" id="file-input" hidden>
+<form
+    class="upload-container dropzone"
+    id="music-dropzone"
+    action="{% url 'upload_music' %}"
+    method="POST"
+    enctype="multipart/form-data">
+    {% csrf_token %}
+    <div class="upload-container">
+        <p class="geist grey">AUDIO FILE</p>
+        <div class="drop-zone">
+            <i class="ph-bold ph-upload-simple"></i>
+            <p>Drag & Drop your music file here</p>
+            <span>or</span>
+            <button id="browse-files" type="button">Browse files</button>
+        </div>
     </div>
-</div>
+</form>
 <div class="upload-container" id="album-cover-container">
     <div>
         <p class="geist grey">ALBUM COVER</p>
